@@ -293,6 +293,7 @@ these are my own solutions... so read them at ur own risk :p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0924-minimize-malware-spread](https://github.com/rupeshhh007/dsa-solutions/tree/main/0924-minimize-malware-spread/) | Hard |
+| [1791-find-center-of-star-graph](https://github.com/rupeshhh007/dsa-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
