@@ -70,6 +70,7 @@ these are my own solutions... so read them at ur own risk :p
 | [0835-image-overlap](https://github.com/rupeshhh007/dsa-solutions/tree/main/0835-image-overlap/) | Medium |
 | [0924-minimize-malware-spread](https://github.com/rupeshhh007/dsa-solutions/tree/main/0924-minimize-malware-spread/) | Hard |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rupeshhh007/dsa-solutions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0997-find-the-town-judge](https://github.com/rupeshhh007/dsa-solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/rupeshhh007/dsa-solutions/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rupeshhh007/dsa-solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/rupeshhh007/dsa-solutions/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
@@ -134,6 +135,7 @@ these are my own solutions... so read them at ur own risk :p
 | [0694-number-of-distinct-islands](https://github.com/rupeshhh007/dsa-solutions/tree/main/0694-number-of-distinct-islands/) | Medium |
 | [0924-minimize-malware-spread](https://github.com/rupeshhh007/dsa-solutions/tree/main/0924-minimize-malware-spread/) | Hard |
 | [0974-subarray-sums-divisible-by-k](https://github.com/rupeshhh007/dsa-solutions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0997-find-the-town-judge](https://github.com/rupeshhh007/dsa-solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1010-pairs-of-songs-with-total-durations-divisible-by-60](https://github.com/rupeshhh007/dsa-solutions/tree/main/1010-pairs-of-songs-with-total-durations-divisible-by-60/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/rupeshhh007/dsa-solutions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rupeshhh007/dsa-solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -293,6 +295,7 @@ these are my own solutions... so read them at ur own risk :p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0924-minimize-malware-spread](https://github.com/rupeshhh007/dsa-solutions/tree/main/0924-minimize-malware-spread/) | Hard |
+| [0997-find-the-town-judge](https://github.com/rupeshhh007/dsa-solutions/tree/main/0997-find-the-town-judge/) | Easy |
 | [1791-find-center-of-star-graph](https://github.com/rupeshhh007/dsa-solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 ## Ordered Set
 | Problem Name | Difficulty |
